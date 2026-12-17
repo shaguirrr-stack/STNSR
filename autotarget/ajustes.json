@@ -1,6 +1,6 @@
 {
  "datos": {
-  "version": 2026121615,
+  "version": 2026121709,
   "_nota": "Para actualizar sin recompilar: edita un valor y manda este archivo al cliente (va al lado de AutoTarget.exe). Si se borra, el programa usa los valores de fabrica.",
   "tolerancia_cm": 600,
   "prediccion_s": 0.06,
@@ -40,18 +40,18 @@
   "espera_quieto_s": 0.3,
   "offsets": {
    "_nota": "Offsets de memoria. Solo cambian si el juego se actualiza. No tocar salvo que deje de funcionar tras un parche del juego.",
-   "_parche": "3er parche 16/12/2026 13:11: clases +0xd810 (escena 0x15ac920, propio 0x15b1cb0, otros 0x15ad5e0), nodo 0x18332f0, objetivo TRose.exe+0x1ab41f0; campos sin cambio. 2o parche 15/12/2026 15:38: clases +0x1020, nodo y objetivo +0x1000 (en la manana: vt_escena 0x159e090, propio 0x15a3420, otros 0x159ed50, objetivo TRose.exe+0x1aa31f0, cuerpo_vt 0x18242f0). 1er parche (antes: vt_escena 0x14cf220, off_fila 0x5b0, off_modelo_char 0x548, off_clan 0xa08, vt_char_propio 0x14d2130, vt_char_otros 0x14cfee0, objetivo TRose.exe+0x19a8060, cuerpo_nodo 0x5a0, cuerpo_vt 0x1741e90, cuerpo_modelo 0x548)",
-   "vt_escena": "0x15ac920",
+   "_parche": "3er parche 16/12/2026 13:11: clases +0xd810 (escena 0x15ac9d0, propio 0x15b1d60, otros 0x15ad690), nodo 0x18331d0, objetivo TRose.exe+0x1ab41f0; campos sin cambio. 2o parche 15/12/2026 15:38: clases +0x1020, nodo y objetivo +0x1000 (en la manana: vt_escena 0x159e090, propio 0x15a3420, otros 0x159ed50, objetivo TRose.exe+0x1aa31f0, cuerpo_vt 0x18242f0). 1er parche (antes: vt_escena 0x14cf220, off_fila 0x5b0, off_modelo_char 0x548, off_clan 0xa08, vt_char_propio 0x14d2130, vt_char_otros 0x14cfee0, objetivo TRose.exe+0x19a8060, cuerpo_nodo 0x5a0, cuerpo_vt 0x1741e90, cuerpo_modelo 0x548)",
+   "vt_escena": "0x15ac9d0",
    "off_id": "0x20",
    "off_fila": "0x6d0",
    "off_modelo_char": "0x668",
    "off_clan": "0xb28",
-   "vt_char_propio": "0x15b1cb0",
-   "vt_char_otros": "0x15ad5e0",
+   "vt_char_propio": "0x15b1d60",
+   "vt_char_otros": "0x15ad690",
    "off_pos": "0x10",
    "objetivo_base": "TRose.exe+0x1ab41f0",
    "cuerpo_nodo": "0x6c0",
-   "cuerpo_vt": "0x18332f0",
+   "cuerpo_vt": "0x18331d0",
    "cuerpo_pos": "0x384",
    "cuerpo_modelo": "0x668",
    "cuerpo_caja": "0x21c",
@@ -63,5 +63,5 @@
    "giro_por_px": -0.00616
   }
  },
- "firma": "a87cfa2f43e7b41514cd1f589e1274fac0efd0d9bbf152515b02351351c587a44a8e1a42f49e2aca11f046141ee1605502c92723b4141340f68673cfe0d6a70f"
+ "firma": "bb0a0a89f4cb674efb5133671b2301812aa1fcf3bbbc0e4faea2e8a434c443f7162c954403e1d579a7ebffb806351dd232f15b50d4b1749e831a211b8d0b2a01"
 }
