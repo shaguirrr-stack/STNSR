@@ -1,17 +1,17 @@
 {
  "datos": {
-  "version": 2026121713,
+  "version": 2026121817,
   "offsets": {
-   "vt_escena": "0x15ac9c0",
+   "vt_escena": "0x15b4988",
    "off_id": "0x20",
    "off_fila": "0x6d0",
-   "vt_char_propio": "0x15b1d50",
-   "vt_char_otros": "0x15ad680",
+   "vt_char_propio": "0x15b9d08",
+   "vt_char_otros": "0x15b5648",
    "off_modelo_char": "0x668",
    "off_clan": "0xb28",
-   "objetivo_base": "TRose.exe+0x1ab41f0",
+   "objetivo_base": "TRose.exe+0x1abd1f0",
    "objetivo_off": "0x18"
   }
  },
- "firma": "43572e3d1a5662e4ab13d466b87c60768065460d42091f81c3eac3915accb255602631216c2ec17fcac5163ee1403e49663484c0b079468f8a85a870ed4d070e"
+ "firma": "fe6524a90cbde42441564b66aa30f8760703717e48daf9679b1253f9a88b0ede01ae2f1d8c6d183cc5e507d62973d457eff535cb9f6cdaab81bfa10be41c520f"
 }
