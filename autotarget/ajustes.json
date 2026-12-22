@@ -1,6 +1,6 @@
 {
  "datos": {
-  "version": 2026122111,
+  "version": 2026122121,
   "_nota": "Para actualizar sin recompilar: edita un valor y manda este archivo al cliente (va al lado de AutoTarget.exe). Si se borra, el programa usa los valores de fabrica.",
   "tolerancia_cm": 600,
   "prediccion_s": 0.06,
@@ -40,14 +40,14 @@
   "espera_quieto_s": 0.3,
   "offsets": {
    "_nota": "Offsets de memoria. Solo cambian si el juego se actualiza. No tocar salvo que deje de funcionar tras un parche del juego.",
-   "_parche": "9o parche 21/12/2026: escena 0x15d80f0, otros 0x15d8db0, propio 0x15dd478, nodo 0x185f600, objetivo TRose.exe+0x1ae51f0, cuerpo_caja 0x1dc (antes 0x21c); demas campos sin cambio. Antes: 8o parche 19/12/2026: escena 0x15b79d8, otros 0x15b8698, propio 0x15bcd58, nodo 0x183e1d0, objetivo TRose.exe+0x1ac01f0; campos sin cambio. Antes: 7o parche 18/12/2026 17:05: escena 0x15b4988, otros 0x15b5648, propio 0x15b9d08, nodo 0x183b1d0, objetivo TRose.exe+0x1abd1f0; campos sin cambio. Antes (6o): 3er parche 16/12/2026 13:11: clases +0xd810 (escena 0x15ac9c0, propio 0x15b1d50, otros 0x15ad680), nodo 0x18331d0, objetivo TRose.exe+0x1ab41f0; campos sin cambio. 2o parche 15/12/2026 15:38: clases +0x1020, nodo y objetivo +0x1000 (en la manana: vt_escena 0x159e090, propio 0x15a3420, otros 0x159ed50, objetivo TRose.exe+0x1aa31f0, cuerpo_vt 0x18242f0). 1er parche (antes: vt_escena 0x14cf220, off_fila 0x5b0, off_modelo_char 0x548, off_clan 0xa08, vt_char_propio 0x14d2130, vt_char_otros 0x14cfee0, objetivo TRose.exe+0x19a8060, cuerpo_nodo 0x5a0, cuerpo_vt 0x1741e90, cuerpo_modelo 0x548)",
-   "vt_escena": "0x15d80f0",
+   "_parche": "10o parche 21/12/2026 noche: escena 0x15d8100, otros 0x15d8dc0, propio 0x15dd488 (+0x10); nodo, objetivo y campos sin cambio. Antes: 9o parche 21/12/2026: escena 0x15d80f0, otros 0x15d8db0, propio 0x15dd478, nodo 0x185f600, objetivo TRose.exe+0x1ae51f0, cuerpo_caja 0x1dc (antes 0x21c); demas campos sin cambio. Antes: 8o parche 19/12/2026: escena 0x15b79d8, otros 0x15b8698, propio 0x15bcd58, nodo 0x183e1d0, objetivo TRose.exe+0x1ac01f0; campos sin cambio. Antes: 7o parche 18/12/2026 17:05: escena 0x15b4988, otros 0x15b5648, propio 0x15b9d08, nodo 0x183b1d0, objetivo TRose.exe+0x1abd1f0; campos sin cambio. Antes (6o): 3er parche 16/12/2026 13:11: clases +0xd810 (escena 0x15ac9c0, propio 0x15b1d50, otros 0x15ad680), nodo 0x18331d0, objetivo TRose.exe+0x1ab41f0; campos sin cambio. 2o parche 15/12/2026 15:38: clases +0x1020, nodo y objetivo +0x1000 (en la manana: vt_escena 0x159e090, propio 0x15a3420, otros 0x159ed50, objetivo TRose.exe+0x1aa31f0, cuerpo_vt 0x18242f0). 1er parche (antes: vt_escena 0x14cf220, off_fila 0x5b0, off_modelo_char 0x548, off_clan 0xa08, vt_char_propio 0x14d2130, vt_char_otros 0x14cfee0, objetivo TRose.exe+0x19a8060, cuerpo_nodo 0x5a0, cuerpo_vt 0x1741e90, cuerpo_modelo 0x548)",
+   "vt_escena": "0x15d8100",
    "off_id": "0x20",
    "off_fila": "0x6d0",
    "off_modelo_char": "0x668",
    "off_clan": "0xb28",
-   "vt_char_propio": "0x15dd478",
-   "vt_char_otros": "0x15d8db0",
+   "vt_char_propio": "0x15dd488",
+   "vt_char_otros": "0x15d8dc0",
    "off_pos": "0x10",
    "objetivo_base": "TRose.exe+0x1ae51f0",
    "cuerpo_nodo": "0x6c0",
@@ -63,5 +63,5 @@
    "giro_por_px": -0.00616
   }
  },
- "firma": "323f316d08e1ec27bab72510b4bca068dd9add2ffa1d17e73f49ed35ce9748ab561e962b42e5708609e0ac3561bd397a1d53cb2feb958e6488c9705ae090d809"
+ "firma": "986aa42caaa5d401bae1a4fa7f35fe43008497f21c413467be91f25a7d3acdfd82092c28d702128b3251c25119d7d2cfbd1bed7ead4ecb6f35f01f89d12e7b0a"
 }
